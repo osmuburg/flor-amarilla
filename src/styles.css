@@ -1,0 +1,71 @@
+:root{
+  --bg1: #fff8e1;
+  --bg2: #fffbe6;
+  --text: #3b2f00;
+}
+
+*{box-sizing:border-box}
+html,body,#root{height:100%;margin:0;padding:0}
+
+.page{
+  position:relative;
+  width:100%;
+  height:100vh;
+  overflow:hidden;
+  background: linear-gradient(180deg, #fffbe6 0%, #fff 60%);
+  display:block;
+  font-family: 'Georgia', serif;
+  color:var(--text);
+}
+
+/* capa de flores (absoluta) */
+.flowers-layer{
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  z-index:1;
+}
+
+/* mensaje centrado */
+.message-layer{
+  position:absolute;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  z-index:5;
+  padding:16px;
+}
+
+.message-box{
+  background: rgba(255,255,255,0.75);
+  padding:18px 22px;
+  border-radius:14px;
+  box-shadow: 0 8px 30px rgba(50, 50, 50, 0.08);
+  text-align:center;
+  max-width:86%;
+  backdrop-filter: blur(4px);
+}
+
+.message-box h1{
+  margin:0 0 10px 0;
+  font-size:clamp(20px,5vw,34px);
+  letter-spacing:0.4px;
+}
+
+.message-box p{
+  margin:0;
+  font-size:clamp(14px,3.6vw,18px);
+  opacity:0.95;
+}
+
+/* nota pie */
+.footer-note{
+  position:absolute;
+  bottom:10px;
+  width:100%;
+  text-align:center;
+  font-size:12px;
+  color: rgba(59,47,0,0.6);
+  z-index:6;
+}
